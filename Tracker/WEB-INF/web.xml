@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee"
+         xmlns:xsi="http://w3.org"
+         xsi:schemaLocation="https://jakarta.ee 
+                             https://jakarta.ee"
+         version="6.0">
+
+    <!-- This maps the HTML form submission to your backend Java Servlet -->
+    <servlet>
+        <servlet-name>ApplyServlet</servlet-name>
+        <servlet-class>com.tracker.ApplyServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ApplyServlet</servlet-name>
+        <url-pattern>/ApplyServlet</url-pattern>
+    </servlet-mapping>
+
+</web-app>

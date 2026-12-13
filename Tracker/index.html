@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Placement Tracker</title>
+    <style>
+        * { box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+        body { margin: 0; padding: 20px; background-color: #f0f2f5; display: flex; flex-direction: column; align-items: center; }
+        .container { background: white; padding: 25px; border-radius: 12px; width: 100%; max-width: 450px; box-shadow: 0px 4px 15px rgba(0,0,0,0.08); }
+        h2 { text-align: center; color: #333; margin-top: 0; font-size: 1.5rem; margin-bottom: 5px; }
+        
+        /* Stylized Synopsis Quote Banner placement */
+        .project-quote { 
+            background: #eef2f7; 
+            border-left: 4px solid #007BFF; 
+            padding: 10px; 
+            margin-bottom: 20px; 
+            font-size: 0.85rem; 
+            color: #444; 
+            border-radius: 0 8px 8px 0;
+            line-height: 1.4;
+        }
+        
+        label { font-weight: 600; font-size: 0.9rem; color: #555; display: block; margin-top: 12px; }
+        input, select { width: 100%; padding: 12px; margin-top: 6px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; background-color: #fff; }
+        input[type="submit"] { background: #007BFF; color: white; border: none; font-weight: bold; margin-top: 24px; cursor: pointer; transition: background 0.2s; }
+        input[type="submit"]:active { background: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>📌 Log New Drive</h2>
+        
+        <!-- Official Synopsis Reference Block added right here at the top of the form view -->
+        <div class="project-quote">
+            <strong>VTU 1BCS302 Project Specification:</strong><br>
+            <i>"An innovative platform implementing inheritance-based Drive models, custom exceptions, and a PriorityQueue alert system to manage upcoming placement timelines."</i>
+        </div>
+
+        <form action="ApplyServlet" method="POST">
+            <label>Student Name:</label>
+            <input type="text" name="studentName" required placeholder="Enter student name">
+
+            <!-- Gender Selectability Condition -->
+            <label>Gender:</label>
+            <select name="gender" required>
+                <option value="" disabled selected>-- Select Gender --</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <!-- Drive Selection Categories -->
+            <label>Drive Type:</label>
+            <select name="driveType" required>
+                <option value="Internship">Internship Drive</option>
+                <option value="Placement">Full-Time Placement Drive</option>
+            </select>
+
+            <!-- Company Options Condition -->
+            <label>Select Company:</label>
+            <select name="company" required>
+                <option value="" disabled selected>-- Select Company --</option>
+                <option value="Google">Google</option>
+                <option value="Microsoft">Microsoft</option>
+                <option value="Infosys">Infosys</option>
+                <option value="TCS">TCS</option>
+                <option value="Accenture">Accenture</option>
+            </select>
+
+            <!-- Job Role Options Condition -->
+            <label>Select Job Role:</label>
+            <select name="roleTitle" required>
+                <option value="" disabled selected>-- Select Job Role --</option>
+                <option value="Software Engineer Intern">Software Engineer Intern</option>
+                <option value="Full-Stack Developer">Full-Stack Developer</option>
+                <option value="Data Analyst">Data Analyst</option>
+                <option value="Cloud Engineer">Cloud Engineer</option>
+                <option value="Systems Engineer">Systems Engineer</option>
+            </select>
+
+            <label>Test / Interview Date:</label>
+            <input type="date" name="deadlineDate" required>
+
+            <label>Current Status:</label>
+            <select name="status">
+                <option value="Applied">Applied</option>
+                <option value="Aptitude/OA">Aptitude / OA Round</option>
+                <option value="Technical Interview">Technical Interview</option>
+                <option value="Selected">Selected 🚀</option>
+            </select>
+            
+            <input type="submit" value="Track Application">
+        </form>
+    </div>
+
+</body>
+</html>
